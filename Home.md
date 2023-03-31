@@ -8,4 +8,4 @@ Abstract: Topic modelling is important for tackling several data mining tasks in
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10083137&isnumber=6514899
 
 # Citation
-M. Bewong et al., "DATM: A Novel Data Agnostic Topic Modelling Technique with Improved Effectiveness for both Short and Long Text," in IEEE Access, doi: 10.1109/ACCESS.2023.3262653.
+Bewong, M., Wondoh, J., Kwashie, S., Liu, J., Liu, L., Li, J., Islam, M., & Kernot, D. (2023). DATM: A Novel Data Agnostic Topic Modelling Technique with Improved Effectiveness for both Short and Long Text. IEEE Access, DOI: 10.1109/ACCESS.2023.3262653.
